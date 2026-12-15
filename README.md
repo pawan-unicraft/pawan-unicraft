@@ -32,8 +32,6 @@ whole product.
 - A change is done when we have watched it work on the real page, on a phone and a desktop, in light and dark.
 - Our own site sends nothing to a third party before a visitor consents.
 - Decisions are written down before large changes, so you can argue with them before they land.
-- We build our own tools when the work needs them, including the browser and UI checks our engineers and AI agents
-  run on every change.
 
 ## Talk to me
 
