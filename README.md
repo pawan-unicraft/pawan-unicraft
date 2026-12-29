@@ -6,9 +6,9 @@
 
 Custom software for a fixed price: MVPs, web and mobile apps, AI features, kiosk and point-of-sale apps, wearable apps and internal tools, for example. The risk sits with us:
 
-- Your first version is live in 10 working days, in your name. You click through it on day 5, and you owe nothing before that demo.
+- Your first version is live in 10 working days, in your name. You click through it on day 5; say no and you owe nothing.
 - If we are late through our fault, that Sprint is free, and we still finish it.
-- Code and accounts are yours from the first commit. Swapping one feature for another never raises the price.
+- The code is in your repository from the first commit and becomes yours as each invoice is paid. Swapping one feature for another never raises the price.
 - Built to WCAG 2.2 AA, checked with automated (axe) and manual keyboard and screen-reader tests.
 
 ## How we work
